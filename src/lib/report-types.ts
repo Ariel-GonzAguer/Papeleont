@@ -40,6 +40,8 @@ export type AuditMeta = {
   elapsedMs: number;
   attempts: number;
   citationCheck: CitationCheck;
+  mode?: 'single' | 'two-phase';
+  triageCandidates?: number;
   truncated?: boolean;
 };
 
@@ -56,5 +58,7 @@ export type InformeMeta = {
   elapsedMs: number;
   attempts: number;
   citationCheck: CitationCheck;
+  mode?: 'single' | 'two-phase';
+  triageCandidates?: number;
   truncated?: boolean;
 };

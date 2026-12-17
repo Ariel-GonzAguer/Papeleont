@@ -247,3 +247,101 @@ export function verifyCitations(
     stats: { total, verified, unverified: total - verified },
   };
 }
+
+/* ── Dos fases: un triaje barato y después una pasada de detalle acotada ── */
+
+export type TriageCandidate = {
+  id: number;
+  tipo: string;
+  resumen: string;
+  docs: string[];
+  lineas: number[];
+};
+
+export const TRIAGE_PROMPT = `Sos Papeleo en modo TRIAJE.
+
+Recibís un paquete de documentos (contratos, cartas, pólizas, facturas, avisos) concatenados en un solo contexto, cada uno con encabezado y líneas numeradas:
+===== DOCUMENTO 2: "carta-seguro.md" (88 líneas) =====
+88| texto de la línea 88
+
+Tu tarea NO es escribir el informe. Listá, en una línea cada uno, los conflictos o problemas más prometedores del paquete, para que una segunda pasada los verifique:
+- números, fechas o montos que no coinciden entre documentos;
+- referencias a anexos, cláusulas o secciones que no existen o no vienen;
+- cláusulas riesgosas, plazos que vencen, cargos duplicados;
+- datos que faltan para poder actuar.
+
+Reglas:
+1. Máximo 8 candidatos, el más importante primero.
+2. Cada candidato: una línea breve, nombrando los documentos y las líneas involucradas. Sin explicaciones largas.
+3. Solo candidatos que puedas sostener con evidencia del paquete. No inventes.
+4. No resumas el paquete. Pará al llegar a 8.
+
+Respondé SOLO con JSON válido, sin markdown:
+{ "candidatos": [ { "id": 1, "tipo": "monto", "resumen": "una línea", "docs": ["carta.md"], "lineas": [12, 40] } ] }`;
+
+export function buildTriageUserPrompt(corpusText: string, instruction?: string): string {
+  const focus = instruction?.trim();
+  return `${corpusText}
+
+===== FIN DEL PAQUETE =====
+
+${focus ? `La persona aclara: ${focus}\n\n` : ''}Listá los candidatos ahora y devolvé el JSON.`;
+}
+
+export function buildDetailUserPrompt(
+  corpusText: string,
+  candidates: TriageCandidate[],
+  instruction?: string,
+): string {
+  const focus = instruction?.trim();
+  return `${corpusText}
+
+===== FIN DEL PAQUETE =====
+
+${focus ? `La persona aclara: ${focus}\n\n` : ''}Una pasada de triaje sobre este mismo paquete propuso estos candidatos:
+${JSON.stringify(candidates)}
+
+Verificá cada candidato contra el paquete y devolvé el JSON final del informe con las partes que se sostienen. Descartá los falsos positivos. Citá nombres exactos de documento y números de línea, con cita literal. Máximo un ítem por candidato, textos breves, máximo 3 citas por ítem.`;
+}
+
+export function parseTriage(raw: string): {
+  candidates: TriageCandidate[] | null;
+  error?: string;
+} {
+  const json = extractJson(raw);
+  if (!json) return { candidates: null, error: 'No hay un objeto JSON en el triaje.' };
+  let data: unknown;
+  try {
+    data = JSON.parse(json);
+  } catch (error) {
+    data = repairTruncatedJson(json);
+    if (!data) {
+      return {
+        candidates: null,
+        error: `JSON de triaje inválido: ${error instanceof Error ? error.message : String(error)}`,
+      };
+    }
+  }
+  if (!data || typeof data !== 'object') {
+    return { candidates: null, error: 'La raíz del JSON de triaje no es un objeto.' };
+  }
+  const list = (data as Record<string, unknown>).candidatos;
+  if (!Array.isArray(list)) return { candidates: [] };
+  const candidates: TriageCandidate[] = [];
+  for (const [index, item] of list.entries()) {
+    if (!item || typeof item !== 'object') continue;
+    const record = item as Record<string, unknown>;
+    const resumen = typeof record.resumen === 'string' ? record.resumen.trim() : '';
+    if (!resumen) continue;
+    candidates.push({
+      id: Number(record.id) || index + 1,
+      tipo: typeof record.tipo === 'string' ? record.tipo : 'otro',
+      resumen,
+      docs: Array.isArray(record.docs) ? record.docs.map(String) : [],
+      lineas: Array.isArray(record.lineas)
+        ? record.lineas.map(Number).filter((n) => Number.isFinite(n) && n > 0)
+        : [],
+    });
+  }
+  return { candidates };
+}

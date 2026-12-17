@@ -66,6 +66,12 @@ El CLI escribe `out/informe.md` y `out/informe.json`.
 - `npm test` corre los tests del núcleo (parseo, recorte de JSON, verificación de citas).
 - El botón **Ver ejemplo** (o `/?example=1`) muestra el informe real guardado en `docs/example-informe.json` sin gastar una llamada.
 
+## Cuando el modelo no devuelve nada
+
+Savant razona internamente antes de responder y ese razonamiento se cobra contra el presupuesto de salida (tope real: 32k tokens). En corpus largos puede agotarlo y devolver una respuesta vacía. No es un problema de longitud de contexto: importa la dificultad de la tarea, no cuántos tokens entran.
+
+Papeleo lo maneja en capas: salida acotada, reintento que baja el esfuerzo de razonamiento, y en el modo `auto` (default) una **corrección en dos fases**: un triaje corto de candidatos y una pasada de detalle que solo verifica esos candidatos. Cada fase manda el paquete completo. Se fuerza con `--two-phase` en el CLI.
+
 ## Estructura
 
 ```
