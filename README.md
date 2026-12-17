@@ -96,3 +96,9 @@ Hecho con [Waku](https://waku.gg), React 19 y Tailwind CSS.
 - PDF sí (capa de texto); DOCX todavía no.
 - El informe puede equivocarse en la interpretación; las citas se verifican, las conclusiones no.
 - No reemplaza a un abogado, contador o asesor.
+
+## Licencia
+
+MIT (ver [LICENSE](LICENSE)). Copyright 2026 Ariel-GonzAguer.
+Es la licencia más simple y permisiva: la herramienta llega a quien la necesite
+sin fricción legal.
