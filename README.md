@@ -46,6 +46,10 @@ npm run dev                 # http://localhost:3000
 
 # o por consola
 npm run audit -- samples/paquete
+
+# paquete grande sintético: generarlo y auditarlo
+npm run generar                       # escribe samples/paquete-grande/
+npm run audit -- samples/paquete-grande --out out/paquete-grande
 ```
 
 El CLI escribe `out/informe.md` y `out/informe.json`.
@@ -59,6 +63,8 @@ El CLI escribe `out/informe.md` y `out/informe.json`.
 ## Un ejemplo real
 
 [`docs/example-informe.md`](docs/example-informe.md) es la salida real sobre el paquete de ejemplo: 15 acciones, 6 riesgos y 6 datos faltantes, con 21/21 citas verificadas contra el fuente, en un solo pedido de ~1.389 tokens de entrada.
+
+Sobre un sobre más grande —[`samples/paquete-grande/`](samples/paquete-grande), 34 documentos que cubren un año entero (facturas de luz, recibos de sueldo, seguro, obra social, banco, municipio)— la corrida de referencia real ([`docs/ejemplo-paquete-grande.md`](docs/ejemplo-paquete-grande.md)) devolvió 43 acciones (9 urgentes), 6 riesgos y **49/49 citas verificadas**, en un solo pedido de ~6.055 tokens de entrada: 1 intento, 186 segundos y 44.618 caracteres de razonamiento interno (`reasoning_effort: minimal`). Entre lo encontrado: el vencimiento del resumen que difiere entre el aviso del banco (10/2) y el resumen (15/2), el cargo por mora de enero repetido en febrero, la franquicia que cambia entre póliza y carta de renovación, y el CUIL con un dígito distinto entre contrato y carta del banco.
 
 - Variables opcionales para corridas grandes: `SUBQ_MAX_TOKENS` (presupuesto de salida, por defecto 32k) y `SUBQ_REASONING_EFFORT` (por defecto `minimal`, el valor más bajo aceptado y el único que deja lugar seguro para la respuesta; `none` está rechazado por la API).
 
@@ -93,8 +99,10 @@ src/
       sample.ts      GET /paquete-ejemplo
 scripts/
   audit.ts           CLI sobre una carpeta o archivos
+  generar-paquete.ts genera el paquete grande sintético (npm run generar)
 samples/
   paquete/           documentos de ejemplo
+  paquete-grande/    sobre de 34 documentos, un año completo (npm run generar)
 ```
 
 Hecho con [Waku](https://waku.gg), React 19 y Tailwind CSS.

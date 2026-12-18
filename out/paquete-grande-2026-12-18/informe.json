@@ -1,0 +1,1002 @@
+{
+  "informe": {
+    "resumen": "Es un paquete de 34 documentos de Mariana Sosa: contrato de alquiler y anexos, seguro de hogar, tarjeta y banco, obra social, facturas de luz, recibos de sueldo y comprobantes. Casi todo está a su nombre, pero hay varias contradicciones entre documentos que conviene aclarar antes de que venzan plazos. Lo más urgente es el aviso de obra en la vereda (plazo de 10 días hábiles), el resumen de tarjeta y la actualización de datos en la obra social.",
+    "documentos": [
+      {
+        "nombre": "anexo-a-garantia.md",
+        "que_es": "Anexo A del contrato: recibo del depósito de garantía de $ 420.000 y las condiciones para que se lo devuelvan.",
+        "acciones": [
+          {
+            "que": "Pedir la devolución del depósito al entregar el inmueble",
+            "cuando": "15 días desde la entrega (el contrato dice 30)",
+            "monto": "$ 420.000",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "anexo-a-garantia.md",
+              "line": 8,
+              "quote": "El depósito se devuelve **dentro de los quince (15) días**",
+              "verified": true
+            }
+          },
+          {
+            "que": "Si hay daños, exigir el presupuesto de reparación en ese plazo",
+            "cuando": "15 días",
+            "monto": "",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "anexo-a-garantia.md",
+              "line": 10,
+              "quote": "entregará presupuesto de reparación dentro de esos",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "anexo-b-inventario.md",
+        "que_es": "Inventario del departamento al 1 de febrero de 2026, con el estado de cada artefacto y observaciones.",
+        "acciones": [
+          {
+            "que": "Comparar los ítems y firmar el acta de entrega al recibir o devolver el inmueble",
+            "cuando": "sin fecha",
+            "monto": "",
+            "prioridad": "tranquilo",
+            "cita": {
+              "doc": "anexo-b-inventario.md",
+              "line": 15,
+              "quote": "Cualquier diferencia al momento de la devolución se registra en el acta",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "aviso-vencimiento-tarjeta.md",
+        "que_es": "Aviso automático del Banco del Centro recordando el vencimiento del resumen de la Visa terminada en 4417.",
+        "acciones": [
+          {
+            "que": "Pagar el resumen de la tarjeta",
+            "cuando": "10 de febrero de 2027 (el resumen dice 15 de febrero)",
+            "monto": "no figura en este aviso",
+            "prioridad": "urgente",
+            "cita": {
+              "doc": "aviso-vencimiento-tarjeta.md",
+              "line": 4,
+              "quote": "vence el **10 de febrero de 2027**",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "carnet-obra-social.md",
+        "que_es": "Constancia de vigencia del carnet de OSEP hasta el 31/03/2027, con el teléfono de autorizaciones.",
+        "acciones": [
+          {
+            "que": "Tener el carnet a mano para pedir autorizaciones",
+            "cuando": "hasta el 31 de marzo de 2027",
+            "monto": "",
+            "prioridad": "tranquilo",
+            "cita": {
+              "doc": "carnet-obra-social.md",
+              "line": 7,
+              "quote": "Carnet vigente hasta el 31 de marzo de 2027.",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "carta-banco-plan-pagos.md",
+        "que_es": "Carta del banco que confirma la adhesión al plan de 3 cuotas del resumen del 23/01/2027, por un total de $ 91.850.",
+        "acciones": [
+          {
+            "que": "Pagar la cuota 1 del plan",
+            "cuando": "15/03/2027",
+            "monto": "$ 30.616,67",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "carta-banco-plan-pagos.md",
+              "line": 10,
+              "quote": "| 1 | 15/03/2027 | $ 30.616,67 |",
+              "verified": true
+            }
+          },
+          {
+            "que": "Pagar la cuota 2",
+            "cuando": "15/04/2027",
+            "monto": "$ 30.616,67",
+            "prioridad": "tranquilo",
+            "cita": {
+              "doc": "carta-banco-plan-pagos.md",
+              "line": 11,
+              "quote": "| 2 | 15/04/2027 | $ 30.616,67 |",
+              "verified": true
+            }
+          },
+          {
+            "que": "Pagar la cuota 3",
+            "cuando": "15/05/2027",
+            "monto": "$ 30.616,67",
+            "prioridad": "tranquilo",
+            "cita": {
+              "doc": "carta-banco-plan-pagos.md",
+              "line": 12,
+              "quote": "| 3 | 15/05/2027 | $ 30.616,67 |",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "carta-municipio-obra.md",
+        "que_es": "Aviso del Municipio sobre una obra en la vereda frente a su casa: pide retirar objetos e informar si hay una rampa o inversor que se deba conservar.",
+        "acciones": [
+          {
+            "que": "Retirar macetones y objetos de la vereda",
+            "cuando": "10 días hábiles desde la notificación",
+            "monto": "",
+            "prioridad": "urgente",
+            "cita": {
+              "doc": "carta-municipio-obra.md",
+              "line": 12,
+              "quote": "retirar los macetones y objetos de la vereda",
+              "verified": true
+            }
+          },
+          {
+            "que": "Informar si hay inversor de cata o rampa propia a preservar",
+            "cuando": "10 días hábiles desde la notificación",
+            "monto": "",
+            "prioridad": "urgente",
+            "cita": {
+              "doc": "carta-municipio-obra.md",
+              "line": 13,
+              "quote": "informar si tiene inversor de cata o rampa propia que deba preservarse",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "carta-obra-social-cobertura.md",
+        "que_es": "Detalle de las coberturas odontológicas de OSEP para 2027 (control y limpieza al 100%, empastes y endodoncia al 50%, prótesis al 30%).",
+        "acciones": [
+          {
+            "que": "Pedir autorización previa antes de una prótesis",
+            "cuando": "sin fecha",
+            "monto": "",
+            "prioridad": "tranquilo",
+            "cita": {
+              "doc": "carta-obra-social-cobertura.md",
+              "line": 13,
+              "quote": "con autorización previa",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "carta-obra-social-datos.md",
+        "que_es": "Carta de OSEP que pide actualizar el domicilio y el grupo familiar por la auditoría anual de padrones.",
+        "acciones": [
+          {
+            "que": "Actualizar domicilio y grupo familiar por la app, mail o delegación",
+            "cuando": "antes del 30 de marzo de 2027",
+            "monto": "",
+            "prioridad": "urgente",
+            "cita": {
+              "doc": "carta-obra-social-datos.md",
+              "line": 6,
+              "quote": "antes del 30 de marzo de 2027",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "carta-seguro-renovacion.md",
+        "que_es": "Carta de la aseguradora que informa la renovación automática de la póliza de hogar 55-88-2213 para 2027 y sus nuevas condiciones.",
+        "acciones": [
+          {
+            "que": "Decidir si mantiene la renovación o la rechaza llamando al 0800",
+            "cuando": "antes del 31 de diciembre de 2026 (ya pasó)",
+            "monto": "",
+            "prioridad": "urgente",
+            "cita": {
+              "doc": "carta-seguro-renovacion.md",
+              "line": 13,
+              "quote": "comuníquese al 0800 antes del 31 de diciembre de 2026",
+              "verified": true
+            }
+          },
+          {
+            "que": "Pagar la prima anual en dos cuotas",
+            "cuando": "sin fecha exacta en la carta",
+            "monto": "$ 118.900",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "carta-seguro-renovacion.md",
+              "line": 9,
+              "quote": "Prima anual: $ 118.900, en dos cuotas",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "cedula-notificacion.md",
+        "que_es": "Constancia oficial de que le notificaron personalmente el aviso de obra el 20/01/2027.",
+        "acciones": [
+          {
+            "que": "Contar los 10 días hábiles del plazo desde esta fecha",
+            "cuando": "desde el 20 de enero de 2027",
+            "monto": "",
+            "prioridad": "urgente",
+            "cita": {
+              "doc": "cedula-notificacion.md",
+              "line": 9,
+              "quote": "Fecha y hora de la notificación: 20 de enero de 2027, 10:42 hs.",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "comprobante-pago-alquiler.md",
+        "que_es": "Comprobante de la transferencia de $ 210.000 por el alquiler de enero 2027.",
+        "acciones": [
+          {
+            "que": "Guardarlo como prueba del pago",
+            "cuando": "sin fecha",
+            "monto": "$ 210.000",
+            "prioridad": "tranquilo",
+            "cita": {
+              "doc": "comprobante-pago-alquiler.md",
+              "line": 9,
+              "quote": "Monto: **$ 210.000**",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "comprobante-pago-luz-enero.md",
+        "que_es": "Comprobante de pago de la factura de luz de enero 2026 por $ 52.490.",
+        "acciones": [
+          {
+            "que": "Guardarlo: sirve para reclamar el cargo por mora que apareció después",
+            "cuando": "sin fecha",
+            "monto": "$ 52.490",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "comprobante-pago-luz-enero.md",
+              "line": 5,
+              "quote": "Fecha: 28 de enero de 2026, 19:44 hs.",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "comprobante-sonrisas.md",
+        "que_es": "Recibo del pago de $ 74.400 a la clínica dental (60% de la factura B 2210).",
+        "acciones": [
+          {
+            "que": "Guardarlo junto con la factura dental",
+            "cuando": "sin fecha",
+            "monto": "$ 74.400",
+            "prioridad": "tranquilo",
+            "cita": {
+              "doc": "comprobante-sonrisas.md",
+              "line": 5,
+              "quote": "Recibimos de Mariana Sosa la suma de",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "contrato-alquiler.md",
+        "que_es": "Contrato de alquiler del departamento 3° B por 24 meses (1/2/2026 a 31/1/2028), con canon de $ 210.000 y depósito de $ 420.000.",
+        "acciones": [
+          {
+            "que": "Pagar el alquiler por transferencia",
+            "cuando": "hasta el día 5 de cada mes",
+            "monto": "$ 210.000",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "contrato-alquiler.md",
+              "line": 10,
+              "quote": "Doscientos diez mil pesos ($ 210.000) mensuales",
+              "verified": true
+            }
+          },
+          {
+            "que": "Reclamar el depósito al finalizar el contrato",
+            "cuando": "dentro de 30 días de la entrega",
+            "monto": "$ 420.000",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "contrato-alquiler.md",
+              "line": 13,
+              "quote": "**dentro de los treinta (30) días** de la entrega del inmueble",
+              "verified": true
+            }
+          },
+          {
+            "que": "Tener en cuenta el ajuste semestral del alquiler por índice ICL",
+            "cuando": "cada 6 meses",
+            "monto": "",
+            "prioridad": "tranquilo",
+            "cita": {
+              "doc": "contrato-alquiler.md",
+              "line": 18,
+              "quote": "El canon se ajusta semestralmente por el índice ICL",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "factura-dental.md",
+        "que_es": "Factura B de la clínica dental por $ 124.000, con una cobertura de obra social del 40% y pago de $ 74.400.",
+        "acciones": [
+          {
+            "que": "Revisar por qué se aplicó 40% de cobertura y no lo que dice la carta de OSEP",
+            "cuando": "sin fecha",
+            "monto": "$ 124.000",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "factura-dental.md",
+              "line": 13,
+              "quote": "Cobertura de obra social: 40%",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "factura-luz-abril.md",
+        "que_es": "Factura de luz de abril 2026 por $ 33.948.",
+        "acciones": [
+          {
+            "que": "Verificar si está pagada y, si no, pagarla",
+            "cuando": "antes del 3 de mayo de 2026",
+            "monto": "$ 33.948",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "factura-luz-abril.md",
+              "line": 14,
+              "quote": "Vencimiento: 3 de mayo de 2026.",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "factura-luz-agosto.md",
+        "que_es": "Factura de luz de agosto 2026 por $ 38.023.",
+        "acciones": [
+          {
+            "que": "Verificar si está pagada y, si no, pagarla",
+            "cuando": "antes del 3 de septiembre de 2026",
+            "monto": "$ 38.023",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "factura-luz-agosto.md",
+              "line": 14,
+              "quote": "Vencimiento: 3 de septiembre de 2026.",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "factura-luz-diciembre.md",
+        "que_es": "Factura de luz de diciembre 2026 por $ 48.211.",
+        "acciones": [
+          {
+            "que": "Verificar si está pagada y, si no, pagarla",
+            "cuando": "antes del 3 de enero de 2027",
+            "monto": "$ 48.211",
+            "prioridad": "urgente",
+            "cita": {
+              "doc": "factura-luz-diciembre.md",
+              "line": 14,
+              "quote": "Vencimiento: 3 de enero de 2027.",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "factura-luz-enero.md",
+        "que_es": "Factura de luz de enero 2026 por $ 52.490.",
+        "acciones": [
+          {
+            "que": "Ya figura pagada el 28/01/2026 según el comprobante",
+            "cuando": "venció el 3 de febrero de 2026",
+            "monto": "$ 52.490",
+            "prioridad": "tranquilo",
+            "cita": {
+              "doc": "factura-luz-enero.md",
+              "line": 14,
+              "quote": "Vencimiento: 3 de febrero de 2026.",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "factura-luz-febrero.md",
+        "que_es": "Factura de luz de febrero 2026 por $ 49.853, con un cargo por mora del período anterior.",
+        "acciones": [
+          {
+            "que": "Pagar o verificar el pago",
+            "cuando": "antes del 4 de marzo de 2026",
+            "monto": "$ 49.853",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "factura-luz-febrero.md",
+              "line": 15,
+              "quote": "Vencimiento: 4 de marzo de 2026.",
+              "verified": true
+            }
+          },
+          {
+            "que": "Reclamar el cargo por mora si corresponde",
+            "cuando": "sin fecha",
+            "monto": "$ 1.850",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "factura-luz-febrero.md",
+              "line": 11,
+              "quote": "Cargo por mora período anterior",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "factura-luz-julio.md",
+        "que_es": "Factura de luz de julio 2026 por $ 39.653.",
+        "acciones": [
+          {
+            "que": "Verificar si está pagada y, si no, pagarla",
+            "cuando": "antes del 3 de agosto de 2026",
+            "monto": "$ 39.653",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "factura-luz-julio.md",
+              "line": 14,
+              "quote": "Vencimiento: 3 de agosto de 2026.",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "factura-luz-junio.md",
+        "que_es": "Factura de luz de junio 2026 por $ 36.393.",
+        "acciones": [
+          {
+            "que": "Verificar si está pagada y, si no, pagarla",
+            "cuando": "antes del 3 de julio de 2026",
+            "monto": "$ 36.393",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "factura-luz-junio.md",
+              "line": 14,
+              "quote": "Vencimiento: 3 de julio de 2026.",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "factura-luz-marzo.md",
+        "que_es": "Factura de luz de marzo 2026 por $ 41.283.",
+        "acciones": [
+          {
+            "que": "Verificar si está pagada y, si no, pagarla",
+            "cuando": "antes del 3 de abril de 2026",
+            "monto": "$ 41.283",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "factura-luz-marzo.md",
+              "line": 14,
+              "quote": "Vencimiento: 3 de abril de 2026.",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "factura-luz-mayo.md",
+        "que_es": "Factura de luz de mayo 2026 por $ 29.465.",
+        "acciones": [
+          {
+            "que": "Verificar si está pagada y, si no, pagarla",
+            "cuando": "antes del 3 de junio de 2026",
+            "monto": "$ 29.465",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "factura-luz-mayo.md",
+              "line": 14,
+              "quote": "Vencimiento: 3 de junio de 2026.",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "factura-luz-noviembre.md",
+        "que_es": "Factura de luz de noviembre 2026 por $ 37.615.",
+        "acciones": [
+          {
+            "que": "Verificar si está pagada y, si no, pagarla",
+            "cuando": "antes del 3 de diciembre de 2026",
+            "monto": "$ 37.615",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "factura-luz-noviembre.md",
+              "line": 14,
+              "quote": "Vencimiento: 3 de diciembre de 2026.",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "factura-luz-octubre.md",
+        "que_es": "Factura de luz de octubre 2026 por $ 30.688.",
+        "acciones": [
+          {
+            "que": "Verificar si está pagada y, si no, pagarla",
+            "cuando": "antes del 3 de noviembre de 2026",
+            "monto": "$ 30.688",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "factura-luz-octubre.md",
+              "line": 14,
+              "quote": "Vencimiento: 3 de noviembre de 2026.",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "factura-luz-septiembre.md",
+        "que_es": "Factura de luz de septiembre 2026 por $ 31.910.",
+        "acciones": [
+          {
+            "que": "Verificar si está pagada y, si no, pagarla",
+            "cuando": "antes del 3 de octubre de 2026",
+            "monto": "$ 31.910",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "factura-luz-septiembre.md",
+              "line": 14,
+              "quote": "Vencimiento: 3 de octubre de 2026.",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "poliza-hogar.md",
+        "que_es": "Póliza integral de hogar 55-88-2213, con vigencia del 10/1/2026 al 10/1/2027, coberturas, franquicias y prima.",
+        "acciones": [
+          {
+            "que": "Denunciar cualquier siniestro apenas lo conozca",
+            "cuando": "dentro de las 72 horas",
+            "monto": "",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "poliza-hogar.md",
+              "line": 25,
+              "quote": "el siniestro debe denunciarse dentro de las 72 horas de conocido",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "recibo-sueldo-diciembre.md",
+        "que_es": "Recibo de sueldo de diciembre 2026: neto $ 453.353, más el aguinaldo proporcional pagado aparte.",
+        "acciones": [
+          {
+            "que": "Controlar que el neto y el aguinaldo coincidan con lo acreditado en el banco",
+            "cuando": "sin fecha",
+            "monto": "$ 453.353",
+            "prioridad": "tranquilo",
+            "cita": {
+              "doc": "recibo-sueldo-diciembre.md",
+              "line": 18,
+              "quote": "SAC proporcional (aguinaldo)** por $ 229.500 pagado aparte el",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "recibo-sueldo-noviembre.md",
+        "que_es": "Recibo de sueldo de noviembre 2026: neto $ 445.469.",
+        "acciones": [
+          {
+            "que": "Controlar el neto acreditado",
+            "cuando": "sin fecha",
+            "monto": "$ 445.469",
+            "prioridad": "tranquilo",
+            "cita": {
+              "doc": "recibo-sueldo-noviembre.md",
+              "line": 16,
+              "quote": "| **Neto** | **$ 445.469** |",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "recibo-sueldo-octubre.md",
+        "que_es": "Recibo de sueldo de octubre 2026: neto $ 438.569.",
+        "acciones": [
+          {
+            "que": "Controlar el neto acreditado",
+            "cuando": "sin fecha",
+            "monto": "$ 438.569",
+            "prioridad": "tranquilo",
+            "cita": {
+              "doc": "recibo-sueldo-octubre.md",
+              "line": 16,
+              "quote": "| **Neto** | **$ 438.569** |",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "resumen-tarjeta-diciembre.md",
+        "que_es": "Resumen de la Visa 4417 con cierre 23/12/2026: total a pagar $ 81.970.",
+        "acciones": [
+          {
+            "que": "Pagar el resumen (o verificar si ya está pago)",
+            "cuando": "15 de enero de 2027",
+            "monto": "$ 81.970",
+            "prioridad": "urgente",
+            "cita": {
+              "doc": "resumen-tarjeta-diciembre.md",
+              "line": 13,
+              "quote": "Vencimiento: 15 de enero de 2027.",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "resumen-tarjeta-noviembre.md",
+        "que_es": "Resumen de la Visa 4417 con cierre 23/11/2026: total a pagar $ 55.460.",
+        "acciones": [
+          {
+            "que": "Verificar si está pago",
+            "cuando": "15 de diciembre de 2026",
+            "monto": "$ 55.460",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "resumen-tarjeta-noviembre.md",
+              "line": 13,
+              "quote": "Vencimiento: 15 de diciembre de 2026.",
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "resumen-tarjeta.md",
+        "que_es": "Resumen de la Visa 4417 con cierre 23/01/2027: total a pagar $ 91.850, con opción de 3 cuotas.",
+        "acciones": [
+          {
+            "que": "Pagar el total del resumen",
+            "cuando": "15 de febrero de 2027",
+            "monto": "$ 91.850",
+            "prioridad": "urgente",
+            "cita": {
+              "doc": "resumen-tarjeta.md",
+              "line": 14,
+              "quote": "Vencimiento: 15 de febrero de 2027.",
+              "verified": true
+            }
+          },
+          {
+            "que": "Si conviene, adherir al plan de 3 cuotas fijas",
+            "cuando": "antes del vencimiento",
+            "monto": "$ 30.616,67 por cuota",
+            "prioridad": "pronto",
+            "cita": {
+              "doc": "resumen-tarjeta.md",
+              "line": 16,
+              "quote": "el total se refinancia en",
+              "verified": true
+            }
+          }
+        ]
+      }
+    ],
+    "fechas_y_montos": [
+      "2026-12-31: último día para rechazar la renovación del seguro (ya pasó)",
+      "2027-01-20: notificación personal de la obra de vereda (según la cédula)",
+      "2027-02-03: vencen los 10 días hábiles de la obra si se cuentan desde el 20/01",
+      "2027-02-15: vence el resumen de tarjeta de $ 91.850 (el aviso dice 2027-02-10)",
+      "2027-03-15: primera cuota del plan de tarjeta, $ 30.616,67",
+      "2027-03-30: plazo para actualizar datos en OSEP",
+      "2027-03-31: vence el carnet de obra social",
+      "$ 420.000: depósito de garantía del alquiler"
+    ],
+    "riesgos": [
+      {
+        "titulo": "El depósito tiene dos plazos distintos",
+        "detalle": "El Anexo A dice que se devuelve en 15 días, pero la cláusula 4 del contrato dice 30. Conviene reclamar por escrito el plazo más corto.",
+        "cita": {
+          "doc": "anexo-a-garantia.md",
+          "line": 8,
+          "quote": "El depósito se devuelve **dentro de los quince (15) días**",
+          "verified": true
+        }
+      },
+      {
+        "titulo": "El seguro no coincide en franquicia, prima ni fechas",
+        "detalle": "La póliza dice franquicia de $ 15.000 por daños de agua y prima de $ 96.400; la carta de renovación dice $ 20.000 y $ 118.900. Además la póliza vence el 10/1/2027 y la carta habla de un vencimiento anterior el 5/1/2026. Pedir una póliza nueva por escrito.",
+        "cita": {
+          "doc": "carta-seguro-renovacion.md",
+          "line": 10,
+          "quote": "Franquicia por daños por agua: $ 20.000",
+          "verified": true
+        }
+      },
+      {
+        "titulo": "Dos fechas de notificación para la obra",
+        "detalle": "La cédula oficial dice 20 de enero de 2027 y la carta del Municipio dice 25 de enero. El plazo de 10 días hábiles cambia según la fecha: conviene contar desde la más temprana (20/01).",
+        "cita": {
+          "doc": "cedula-notificacion.md",
+          "line": 9,
+          "quote": "Fecha y hora de la notificación: 20 de enero de 2027, 10:42 hs.",
+          "verified": true
+        }
+      },
+      {
+        "titulo": "La tarjeta vence en fechas distintas",
+        "detalle": "El aviso dice 10 de febrero de 2027, el resumen dice 15 de febrero y la carta del plan dice que el vencimiento del 15/02 queda sin efecto. Confirmar con el banco qué fecha rige para no pagar de más.",
+        "cita": {
+          "doc": "resumen-tarjeta.md",
+          "line": 14,
+          "quote": "Vencimiento: 15 de febrero de 2027.",
+          "verified": true
+        }
+      },
+      {
+        "titulo": "CUIL distinto en la carta del banco",
+        "detalle": "En casi todos los documentos el CUIL es 27-31456789-4, pero la carta del plan de pagos dice 27-31456789-1. Puede ser un error de tipeo, pero conviene pedir la corrección.",
+        "cita": {
+          "doc": "carta-banco-plan-pagos.md",
+          "line": 5,
+          "quote": "CUIL 27-31456789-1",
+          "verified": true
+        }
+      },
+      {
+        "titulo": "Cargo por mora de luz que no parece corresponder",
+        "detalle": "La factura de febrero de 2026 cobra $ 1.850 de mora por la factura de enero, pero el comprobante muestra que se pagó el 28/01/2026, antes del vencimiento del 3/2/2026. Reclamar con el comprobante.",
+        "cita": {
+          "doc": "factura-luz-febrero.md",
+          "line": 17,
+          "quote": "el cargo por mora corresponde a la factura de enero emitida el 2026-01-12",
+          "verified": true
+        }
+      }
+    ],
+    "falta_informacion": [
+      "El Anexo C (reglamento del edificio), que el contrato dice haber recibido y no está en el paquete.",
+      "Los comprobantes de pago de las facturas de luz de 2026: sólo está el de enero.",
+      "El comprobante de la segunda cuota del seguro de hogar y del pago de la prima renovada.",
+      "Una confirmación del banco sobre qué vencimiento de la tarjeta rige (10, 15 de febrero o el plan de 3 cuotas).",
+      "Una explicación de OSEP sobre la cobertura dental: la factura cobró 40% y la carta dice 50% en empastes y 100% en limpieza.",
+      "El acta de entrega del inmueble y el presupuesto de daños, si hubiera, para recuperar el depósito."
+    ],
+    "borrador": {
+      "para": "Propiedades Delta SRL (administración del alquiler)",
+      "asunto": "Aclaración del plazo para devolver el depósito de garantía — Depto 3° B",
+      "cuerpo": "Buen día:\n\nSoy Mariana Sosa, locataria del departamento 3° B de Av. Siempreviva 742. Les escribo por el depósito de $ 420.000 que figura en el Anexo A. Ese anexo dice que se devuelve dentro de los 15 días de la entrega del inmueble con inventario conforme, pero la cláusula 4 del contrato menciona 30 días.\n\nLes pido que me confirmen por escrito qué plazo aplican y que, al recibir el inmueble, firmemos el acta de entrega con el inventario del Anexo B. Si hay daños, pido el presupuesto de reparación dentro de esos mismos 15 días, como dice el Anexo A.\n\nQuedo disponible para coordinar la entrega el [completar fecha].\n\nSaludos,\nMariana Sosa\nCUIL 27-31456789-4"
+    }
+  },
+  "meta": {
+    "model": "subq-savant-1.4",
+    "docs": [
+      {
+        "name": "anexo-a-garantia.md",
+        "lines": 13,
+        "chars": 571
+      },
+      {
+        "name": "anexo-b-inventario.md",
+        "lines": 17,
+        "chars": 594
+      },
+      {
+        "name": "aviso-vencimiento-tarjeta.md",
+        "lines": 11,
+        "chars": 396
+      },
+      {
+        "name": "carnet-obra-social.md",
+        "lines": 10,
+        "chars": 351
+      },
+      {
+        "name": "carta-banco-plan-pagos.md",
+        "lines": 17,
+        "chars": 569
+      },
+      {
+        "name": "carta-municipio-obra.md",
+        "lines": 17,
+        "chars": 719
+      },
+      {
+        "name": "carta-obra-social-cobertura.md",
+        "lines": 17,
+        "chars": 514
+      },
+      {
+        "name": "carta-obra-social-datos.md",
+        "lines": 16,
+        "chars": 556
+      },
+      {
+        "name": "carta-seguro-renovacion.md",
+        "lines": 15,
+        "chars": 638
+      },
+      {
+        "name": "cedula-notificacion.md",
+        "lines": 13,
+        "chars": 452
+      },
+      {
+        "name": "comprobante-pago-alquiler.md",
+        "lines": 13,
+        "chars": 357
+      },
+      {
+        "name": "comprobante-pago-luz-enero.md",
+        "lines": 13,
+        "chars": 336
+      },
+      {
+        "name": "comprobante-sonrisas.md",
+        "lines": 9,
+        "chars": 254
+      },
+      {
+        "name": "contrato-alquiler.md",
+        "lines": 25,
+        "chars": 1351
+      },
+      {
+        "name": "factura-dental.md",
+        "lines": 16,
+        "chars": 444
+      },
+      {
+        "name": "factura-luz-abril.md",
+        "lines": 21,
+        "chars": 712
+      },
+      {
+        "name": "factura-luz-agosto.md",
+        "lines": 21,
+        "chars": 719
+      },
+      {
+        "name": "factura-luz-diciembre.md",
+        "lines": 21,
+        "chars": 717
+      },
+      {
+        "name": "factura-luz-enero.md",
+        "lines": 16,
+        "chars": 478
+      },
+      {
+        "name": "factura-luz-febrero.md",
+        "lines": 18,
+        "chars": 511
+      },
+      {
+        "name": "factura-luz-julio.md",
+        "lines": 21,
+        "chars": 714
+      },
+      {
+        "name": "factura-luz-junio.md",
+        "lines": 21,
+        "chars": 713
+      },
+      {
+        "name": "factura-luz-marzo.md",
+        "lines": 21,
+        "chars": 713
+      },
+      {
+        "name": "factura-luz-mayo.md",
+        "lines": 21,
+        "chars": 712
+      },
+      {
+        "name": "factura-luz-noviembre.md",
+        "lines": 21,
+        "chars": 721
+      },
+      {
+        "name": "factura-luz-octubre.md",
+        "lines": 21,
+        "chars": 719
+      },
+      {
+        "name": "factura-luz-septiembre.md",
+        "lines": 21,
+        "chars": 720
+      },
+      {
+        "name": "poliza-hogar.md",
+        "lines": 27,
+        "chars": 943
+      },
+      {
+        "name": "recibo-sueldo-diciembre.md",
+        "lines": 20,
+        "chars": 601
+      },
+      {
+        "name": "recibo-sueldo-noviembre.md",
+        "lines": 17,
+        "chars": 435
+      },
+      {
+        "name": "recibo-sueldo-octubre.md",
+        "lines": 17,
+        "chars": 433
+      },
+      {
+        "name": "resumen-tarjeta-diciembre.md",
+        "lines": 14,
+        "chars": 386
+      },
+      {
+        "name": "resumen-tarjeta-noviembre.md",
+        "lines": 14,
+        "chars": 403
+      },
+      {
+        "name": "resumen-tarjeta.md",
+        "lines": 18,
+        "chars": 539
+      }
+    ],
+    "chars": 24220,
+    "approxInputTokens": 6055,
+    "usage": {
+      "promptTokens": 10097,
+      "completionTokens": 18866
+    },
+    "elapsedMs": 186423,
+    "attempts": 1,
+    "citationCheck": {
+      "total": 49,
+      "verified": 49,
+      "unverified": 0
+    },
+    "mode": "single",
+    "reasoningChars": 44618
+  }
+}
