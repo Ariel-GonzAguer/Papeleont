@@ -61,4 +61,6 @@ export type InformeMeta = {
   mode?: 'single' | 'two-phase';
   triageCandidates?: number;
   truncated?: boolean;
+  /** Caracteres de razonamiento interno del intento que produjo el informe. */
+  reasoningChars?: number;
 };

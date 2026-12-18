@@ -19,6 +19,9 @@ export function informeToMarkdown(informe: Informe, meta: InformeMeta): string {
   const lines: string[] = [];
   lines.push('# Papeleo · informe del paquete', '');
   lines.push(`Documentos: ${meta.docs.length} · ${meta.docs.reduce((n, d) => n + d.lines, 0).toLocaleString()} líneas · ~${meta.approxInputTokens.toLocaleString()} tokens de entrada`);
+  if (meta.reasoningChars !== undefined) {
+    lines.push(`Razonamiento (último intento): ${meta.reasoningChars.toLocaleString()} caracteres`);
+  }
   lines.push(`Citas verificadas: ${meta.citationCheck.verified}/${meta.citationCheck.total}`, '');
 
   lines.push('## En pocas palabras', '', informe.resumen || '(sin resumen)', '');

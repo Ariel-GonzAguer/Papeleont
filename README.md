@@ -2,6 +2,8 @@
 
 **Tus papeles, explicados.** Pegá un paquete de documentos administrativos y entendé en palabras simples qué son, qué tenés que hacer, cuándo, cuánto, qué dice la letra chica y qué respuesta conviene mandar.
 
+**Demo de 30 segundos:** [español](demo/papeleo.mp4) · [English](demo/papeleo-en.mp4)
+
 Entrada para la **Contextmaxxing Competition** (categoría Agent Workflow / Document Intelligence).
 
 ## Para quién es
@@ -58,11 +60,11 @@ El CLI escribe `out/informe.md` y `out/informe.json`.
 
 [`docs/example-informe.md`](docs/example-informe.md) es la salida real sobre el paquete de ejemplo: 15 acciones, 6 riesgos y 6 datos faltantes, con 21/21 citas verificadas contra el fuente, en un solo pedido de ~1.389 tokens de entrada.
 
-- Variables opcionales para corridas grandes: `SUBQ_MAX_TOKENS` (presupuesto de salida, por defecto 32k) y `SUBQ_REASONING_EFFORT` (`low` recorta el razonamiento interno del modelo).
+- Variables opcionales para corridas grandes: `SUBQ_MAX_TOKENS` (presupuesto de salida, por defecto 32k) y `SUBQ_REASONING_EFFORT` (por defecto `minimal`, el valor más bajo aceptado y el único que deja lugar seguro para la respuesta; `none` está rechazado por la API).
 
 ## Formatos y tests
 
-- Entrada de texto: `.txt`, `.md`, `.csv`, `.json`, `.xml`, `.html`, `.log`, `.yaml` y **`.pdf`** (capa de texto extraída con `unpdf`).
+- Entrada de texto: `.txt`, `.md`, `.csv`, `.json`, `.xml`, `.html`, `.log`, `.yaml`, **`.pdf`** (capa de texto extraída con `unpdf`) y **`.docx`** (texto extraído con `mammoth`; el `.doc` viejo, Word 97-2003, no está soportado).
 - `npm test` corre los tests del núcleo (parseo, recorte de JSON, verificación de citas).
 - El botón **Ver ejemplo** (o `/?example=1`) muestra el informe real guardado en `docs/example-informe.json` sin gastar una llamada.
 
@@ -70,7 +72,7 @@ El CLI escribe `out/informe.md` y `out/informe.json`.
 
 Savant razona internamente antes de responder y ese razonamiento se cobra contra el presupuesto de salida (tope real: 32k tokens). En corpus largos puede agotarlo y devolver una respuesta vacía. No es un problema de longitud de contexto: importa la dificultad de la tarea, no cuántos tokens entran.
 
-Papeleo lo maneja en capas: salida acotada, reintento que baja el esfuerzo de razonamiento, y en el modo `auto` (default) una **corrección en dos fases**: un triaje corto de candidatos y una pasada de detalle que solo verifica esos candidatos. Cada fase manda el paquete completo. Se fuerza con `--two-phase` en el CLI. El triaje y los reintentos usan `reasoning_effort: minimal` (el valor más bajo aceptado) porque es lo que efectivamente deja lugar para la respuesta.
+Papeleo lo maneja en capas: el `reasoning_effort` por defecto es `minimal` en todos los pedidos (override con `SUBQ_REASONING_EFFORT`), la salida está acotada, y en el modo `auto` (default) hay una **corrección en dos fases**: un triaje corto de candidatos y una pasada de detalle que solo verifica esos candidatos. Cada fase manda el paquete completo y tiene un reintento breve ("respondé solo con el JSON, máximo N ítems") si la respuesta vuelve vacía o no parseable. Se fuerza con `--two-phase` en el CLI.
 
 ## Estructura
 
@@ -99,7 +101,7 @@ Hecho con [Waku](https://waku.gg), React 19 y Tailwind CSS.
 
 ## Límites
 
-- PDF sí (capa de texto); DOCX todavía no.
+- PDF (capa de texto) y `.docx` (`mammoth`) sí; el `.doc` viejo (Word 97-2003) no.
 - El informe puede equivocarse en la interpretación; las citas se verifican, las conclusiones no.
 - No reemplaza a un abogado, contador o asesor.
 
